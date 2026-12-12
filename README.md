@@ -1,47 +1,28 @@
-# Knowledge Hub｜统一技术知识体系
+# Knowledge Hub｜技术知识体系
 
-> 私有 GitHub 知识库。**只保留知识，不保存代码。**
+这是一个只保存可复用技术知识的私有知识库。内容按问题域组织，不按项目或旧仓库组织；不收录源代码、代码片段、脚本、可执行配置、个人信息或职业规划。
 
-## 从主题进入知识
+## 知识入口
 
-### 光通信
+- [知识地图](knowledge-map.md)：领域关系、学习路径与跨域索引
+- [光通信](knowledge/optical/README.md)：链路、器件、模块管理、标准与诊断
+- [AI 与 Agent](knowledge/ai-agent/README.md)：模型能力、RAG、Agent、评估与治理
+- [软件架构](knowledge/software/README.md)：边界、分布式可靠性、数据、可观测性与安全
+- [测试技术](knowledge/testing/README.md)：策略、设计、自动化、度量与测试平台
+- [产品与技术方法论](knowledge/product-methodology/README.md)：发现、需求、决策、交付与度量
+- [知识工程](knowledge/knowledge-engineering/README.md)：证据、写作、生命周期与检索
+- [故障机理](knowledge/troubleshooting/README.md)：可复用的诊断模型
 
-- [光模块管理接口：I²C、MSA 与 CMIS](knowledge/optical/optical-module-management-overview.md)
-- [光通信接口标准体系](knowledge/optical/standards-landscape.md)
+## 使用方式
 
-### 软件架构与工程
+遇到问题时先从知识地图判断其所属层级，再进入主题主页。每篇正文尽量回答五个问题：概念是什么、为什么重要、如何判断、常见误区是什么、与哪些主题相关。重要事实应能追溯到一手规范或明确标注为经验性结论。
 
-- [可演进系统的架构原则](knowledge/software/architecture-principles.md)
-- [软件质量与依赖安全](knowledge/software/quality-and-security.md)
+## 内容边界
 
-### 测试与质量
+本仓库只保存知识与决策框架。产品专有参数、操作指令、生产写入值、账号凭证、项目过程记录和迁移清单均不属于知识正文。旧仓库只作为必要的查证线索，不作为本仓库的目录结构或完成度基准。
 
-- [测试平台能力模型与质量闭环](knowledge/testing/testing-platform-concepts.md)
+## 维护规则
 
-### AI 与知识工程
+一类概念只保留一份主正文，其他文档通过链接引用；新增内容先查重，再确定主归属。事实性内容记录复核日期与适用边界。规范版本变化时保留“结论为何变化”的说明，而不是静默覆盖。具体规则见[知识维护与质量标准](knowledge/knowledge-engineering/maintenance-and-quality.md)。
 
-- [研究证据分级与引用原则](knowledge/knowledge-engineering/evidence-and-citation.md)
-
-### 通用故障知识
-
-- [Windows 排除端口范围与绑定失败](knowledge/troubleshooting/windows-excluded-port-ranges.md)
-
-## 知识体系的边界
-
-- **不收录**源代码、代码片段、脚本、可执行配置、自动化技能或仓库镜像。
-- **不涉及**个人信息、职业规划、账号凭证及敏感实现细节。
-- 按知识主题组织，不按旧仓库名称组织；一类概念只维护一份主要正文。
-- 每篇知识明确适用范围、验证状态、来源和复核日期。
-- 对未经独立验证的规范细节和经验结论，保留限定说明，不写成无条件事实。
-
-## 整合方式
-
-本仓库**不是旧仓库的文件迁移副本**。从既有材料抽取可复用知识，重写为跨项目、无代码、可追溯的专题正文。原仓库是否归档由仓库所有者自行决定；本仓库不执行旧仓库归档或删除。
-
-## 维护原则
-
-新主题先检查是否应并入已有正文。优先补充定义、边界、因果关系、决策框架和证据，而非复制项目过程记录。来源资料仅作查证线索；原仓库关闭或归档前，重要结论应逐步补充可长期访问的官方标准、论文或公开参考。
-
-## 整理记录
-
-[初步来源盘点](migration-inventory.md) · [早期文件级记录](migration-files-phase2.md)（历史记录，仅用于追溯；不再以“迁移完成率”衡量知识库质量）
+**本轮体系复核日期：2026-12-12**
