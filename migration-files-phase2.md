@@ -30,3 +30,14 @@
 - 逐篇读取候选正文，扩大文件级清单。
 - 识别 AI、光通信、软件架构和测试方法之间的重复主题。
 - 检查旧仓库的定时采集及 Documize 同步依赖，再制定归档顺序。
+
+## 第二批迁移记录（2026-12-12）
+
+| 来源文件 | 迁移结果 | 备注 |
+| --- | --- | --- |
+| optical-module-playbook / knowledge-base/solutions/01-模块管理基础/01-01-I2C低速管理接口.md | [光模块管理接口分层关系](knowledge/optical/optical-module-management-overview.md) | 与 CMIS 概览交叉提炼，未复制访问命令 |
+| optical-module-playbook / knowledge-base/solutions/03-CMIS与标准体系/03-01-标准体系与CMIS概览.md | [光通信标准体系](knowledge/optical/standards-landscape.md) | 同时为光模块管理概览提供来源 |
+| troubleshooting-playbook / knowledge-base/solutions/01-Windows系统与网络/01-01-winnat-保留端口与本地服务绑定失败.md | [Windows 排除端口范围故障机理](knowledge/troubleshooting/windows-excluded-port-ranges.md) | 去除设备细节、具体端口与命令脚本 |
+| test-platform-playbook / OpenTestMind/solutions/01-平台定位与架构总览/01-00-本章导读.md | 未迁移 | 章节导航显示正文存在待完善及设计稿；需逐篇审核后再提炼 |
+
+**统计口径**：本阶段累计新增 4 篇提炼后的正式知识正文（第一批 1 篇，本批 3 篇）。这不是全量迁移数量；来源仍须按原始规范进一步核对。
